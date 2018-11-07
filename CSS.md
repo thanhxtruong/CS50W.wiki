@@ -4,3 +4,12 @@ For example, it can be used to:
     * Style an element when a user mouses over it
     * Style visited and unvisited links differently
     * Style an element when it gets focus
+* [Medial Queries](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/print.html)
+    * Style property to make the display invisible
+* [Responsive Display](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/responsive0.html)
+  Adjust display based on screen size (view port) [Screen Size](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/responsive1.html)
+  Move items appeared in multiple rows/columns based on screen size using [Flexbox](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/flexbox.html)
+  Auto shrink grid/table [grid](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/grid.html)
+* Use [boostrap](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/bootstrap.html) to style html.
+* CSS doesn't support variable but [SCSS](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/variables/variables.scss) does
+
