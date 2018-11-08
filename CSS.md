@@ -11,5 +11,8 @@ For example, it can be used to:
   Move items appeared in multiple rows/columns based on screen size using [Flexbox](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/flexbox.html)
   Auto shrink grid/table [grid](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/grid.html)
 * Use [boostrap](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/bootstrap.html) to style html.
-* CSS doesn't support variable but [SCSS](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/variables/variables.scss), an extension of CSS does
+* CSS doesn't support variable but [SCSS](https://github.com/thanhxtruong/CS50W/blob/master/src/src1/variables/variables.scss), an extension of CSS does. However, SCSS files will need to be converted into CSS files using the command below in case browser doesn't support SCSS:<br/>
+    `sass variables.scss variables.css`
+  Use the command below to tell 'sass' to "watch" and auto-compile .scss file every time a change is made:<br/>
+    `sass --watch variables.scss variables.css`
 
