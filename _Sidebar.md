@@ -2,4 +2,4 @@
 * CSS
     * Bootstrap
 * HTML
-    * HTML tags
+    * [HTML Tags](https://github.com/thanhxtruong/CS50W/wiki/HTML-Tags)
