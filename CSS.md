@@ -17,8 +17,5 @@ For example, it can be used to:
   Use the command below to tell 'sass' to "watch" and auto-compile .scss file every time a change is made:<br/>
     `sass --watch variables.scss variables.css`
 * CSS Syntax: `<selector> {<property>:<value>;<property>:<value>}`
-* CSS Selector: used to find or select HTML elements based on their element name, id, class, attribute, etc.
-    * [Element Selector](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_element)<br/>
-    * [id Selector:](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_id) use the id attribute of an HTML element to select specific element<br/>
-    * Class selector can be used to apply the same style to [different HTML elements](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_class) or only [specific HTML elements](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_element_class) or apply [more than one class to HTML elements](https://www.w3schools.com/css/tryit.asp?filename=trycss_syntax_element_class2)
+
 
