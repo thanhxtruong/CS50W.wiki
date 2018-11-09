@@ -1,0 +1,1 @@
+1. **Nesting:** Unlike HTML, CSS doesn't support nested and hierarchy structure. Sass allows nesting CSS selectors in a way that follows the same visual hierarchy as HTML.<br/>
