@@ -1,3 +1,4 @@
+* Use `<link rel="stylesheet" href="<filename.css">>` to link `.css` file to HTML.<br/>
 * Pseudo class: [hover.html]( https://github.com/thanhxtruong/CS50W/blob/master/src/src1/hover.html)
 A pseudo-class is used to define a special state of an element.
 For example, it can be used to:
