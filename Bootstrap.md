@@ -1,0 +1,1 @@
+* Bootstrap can be either downloaded or included from a CDN (Content Delivery Network).
