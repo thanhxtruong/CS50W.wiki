@@ -7,3 +7,5 @@
     * To select elements with a specific class, use `.class_name`<br/>
     * To specify only specific HTML elements of a class, use `<element_name>.<class_name>`. For example, `p.hometown` styles all `<p>` elements with `class="hometown"`.<br/>
     * HTML elements can also refer to more than one class. For example, `<p class="center large"> ...</p>`<br/>
+* **element>element selector:**<br/>
+    * Select elements with a specific parents. For example, `div > p` selects every `<p>` element where parent is a `<div>` element<br/>
