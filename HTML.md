@@ -9,5 +9,5 @@
 * Syntax: `id="id_name"`. To reference in CSS file, `#id`<br/>
 * Difference between `.class` and `#id`: `#id` can be used to identify only one element while `.class` can be used to identify more than one.<br/>
 # HTML Character References
-![Attached Picture of HTML Character Reference](https://github.com/thanhxtruong/mario/issues/1#issuecomment-438629072)
+![](https://user-images.githubusercontent.com/44330849/48479505-89c15800-e7d5-11e8-9982-6407a3c087c8.png)
 
