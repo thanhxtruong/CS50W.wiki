@@ -1,3 +1,4 @@
+![](https://github.com/thanhxtruong/CS50W/blob/master/HTML%20structure.PNG)
 # HTML Class Attribute
 * Used to define equal style for elements with the same class name<br/>
 * Can be used on [in-line element](https://www.w3schools.com/html/tryit.asp?filename=tryhtml_classes_span) to style certain portions of the element<br/>
